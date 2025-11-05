@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier
+_commit: v0.4.1
+_src_path: https://github.com/linkml/linkml-project-copier
+add_example: true
+copyright_year: '2025'
+email: emmakcosta@gmail.com
+full_name: Emma Costa
+gh_action_docs_preview: true
+gh_action_pypi: false
+github_org: emkcosta
+license: MIT
+project_description: This is a test schema from LinkML tutorial.
+project_name: linkml-tutorial-2025
+project_slug: linkml_tutorial_2025-ekc
+
